@@ -2,176 +2,176 @@
   {
     "id": 1,
     "difficulty": "easy",
-    "question": "What is the main purpose of this document?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What is the full name of the degree programme covered by this syllabus?",
+    "reference_answer": "Bachelor of Engineering (B.E.) in Computer Science and Engineering, Artificial Intelligence and Data Science.",
     "answerable": true
   },
   {
     "id": 2,
     "difficulty": "easy",
-    "question": "Which programme or subject is introduced first?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Which university faculty is named on the cover of the syllabus?",
+    "reference_answer": "Faculty of Engineering, Osmania University.",
     "answerable": true
   },
   {
     "id": 3,
     "difficulty": "easy",
-    "question": "What is the duration of the programme described?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What is the stated academic period of the syllabus?",
+    "reference_answer": "The syllabus states 2020–2024 and also includes a proposed 2021–2025 academic period in the document.",
     "answerable": true
   },
   {
     "id": 4,
     "difficulty": "easy",
-    "question": "Which department is responsible for the programme?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Name one subject listed in Semester V.",
+    "reference_answer": "Machine Learning and Techniques; Database Management System; Automata Languages and Computation; Artificial Intelligence; or a listed elective.",
     "answerable": true
   },
   {
     "id": 5,
     "difficulty": "easy",
-    "question": "Name one core subject listed in the curriculum.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Which subject is listed in Semester VII as a core course?",
+    "reference_answer": "Deep Learning and Artificial Intelligence and Robotics are listed in Semester VII.",
     "answerable": true
   },
   {
     "id": 6,
     "difficulty": "easy",
-    "question": "What is the stated eligibility requirement?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Name one elective listed for Semester V.",
+    "reference_answer": "Mathematical Model for Data Science, Machine Vision, Web Technology, Foundation of Cryptography, Speech Processing, Artificial Neural Networks, or Internet of Things.",
     "answerable": true
   },
   {
     "id": 7,
     "difficulty": "easy",
-    "question": "Which semester contains the subject named in the document?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Which practical/laboratory subject is listed in Semester V?",
+    "reference_answer": "Machine Learning Lab or DBMS Lab is listed in Semester V.",
     "answerable": true
   },
   {
     "id": 8,
     "difficulty": "easy",
-    "question": "How many credits are assigned to the specified course?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What is the title of the Semester VIII project course?",
+    "reference_answer": "Project Work-II is listed in Semester VIII.",
     "answerable": true
   },
   {
     "id": 9,
     "difficulty": "easy",
-    "question": "Name one practical or laboratory component mentioned.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What does CIE stand for in the syllabus?",
+    "reference_answer": "Continuous Internal Evaluation.",
     "answerable": true
   },
   {
     "id": 10,
     "difficulty": "easy",
-    "question": "Which body or institution published this document?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What does SEE stand for in the syllabus?",
+    "reference_answer": "Semester End Examination (University Exam).",
     "answerable": true
   },
   {
     "id": 11,
     "difficulty": "hard",
-    "question": "Compare the stated learning outcomes of two related courses.",
-    "reference_answer": "Replace with a comparison supported by the selected PDF.",
+    "question": "Compare the main academic focus of Semester V and Semester VII using the named subjects.",
+    "reference_answer": "Semester V includes Machine Learning and Techniques, DBMS, Artificial Intelligence and electives such as Machine Vision and Artificial Neural Networks. Semester VII includes Deep Learning and Artificial Intelligence and Robotics, showing progression toward advanced AI topics.",
     "answerable": true
   },
   {
     "id": 12,
     "difficulty": "hard",
-    "question": "Trace how the curriculum progresses from foundational to advanced topics.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "How does the programme combine theory and practical learning in Semester V?",
+    "reference_answer": "Semester V lists theory courses such as Machine Learning and Techniques, DBMS, Automata Languages and Computation, Artificial Intelligence and electives, alongside Machine Learning Lab, DBMS Lab and a Mini Project.",
     "answerable": true
   },
   {
     "id": 13,
     "difficulty": "hard",
-    "question": "Which prerequisites connect to the advanced subject, and where are they listed?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Identify the progression of project work from Semester VII to Semester VIII.",
+    "reference_answer": "Semester VII includes Project Seminar (Phase-I), while Semester VIII includes Project Work-II and a Technical Seminar.",
     "answerable": true
   },
   {
     "id": 14,
     "difficulty": "hard",
-    "question": "Summarise the assessment structure for the selected course.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Which data-focused topics appear across the programme's named courses and electives?",
+    "reference_answer": "The syllabus includes Foundation of Data Science, Advanced Data Science, Mathematical Model for Data Science, Data Science Lab, Big Data Analytics, Mining of Massive Datasets, Business Intelligence and Social Media Analytics.",
     "answerable": true
   },
   {
     "id": 15,
     "difficulty": "hard",
-    "question": "Identify the practical skills expected from the programme and cite the evidence.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Explain how AI topics become more specialised in later semesters.",
+    "reference_answer": "The programme includes Introduction to Artificial Intelligence and Machine Learning in earlier semesters, then Machine Learning and Techniques and Artificial Intelligence in Semester V, and Deep Learning plus Artificial Intelligence and Robotics in Semester VII. Electives include ANN, Machine Vision, Speech Processing and NLP.",
     "answerable": true
   },
   {
     "id": 16,
     "difficulty": "hard",
-    "question": "How do the listed electives differ from the core courses?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What evidence shows that the curriculum includes career-oriented or applied work?",
+    "reference_answer": "The syllabus includes practical laboratories, mini project work, summer internship, project seminar, technical seminar and Project Work-II.",
     "answerable": true
   },
   {
     "id": 17,
     "difficulty": "hard",
-    "question": "Find a course with a prerequisite and explain the relationship.",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "Name three distinct elective areas offered across the programme.",
+    "reference_answer": "Examples include cloud computing, edge computing, information retrieval systems, natural language processing, cybersecurity, blockchain technology, machine vision, speech processing and human-computer interaction.",
     "answerable": true
   },
   {
     "id": 18,
     "difficulty": "hard",
-    "question": "What is the total credit requirement, and how is it distributed?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What is the role of the Semester VII project seminar according to the course title?",
+    "reference_answer": "It is labelled Project Seminar (Phase-I), indicating an initial project planning or presentation stage before the later Semester VIII project work.",
     "answerable": true
   },
   {
     "id": 19,
     "difficulty": "hard",
-    "question": "Which topics are repeated or developed across multiple semesters?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "How are computing foundations and advanced AI subjects represented in the course structure?",
+    "reference_answer": "Foundational subjects include Data Structures and Algorithms, Discrete Mathematics, Computer Organization, Operating Systems and Computer Networks. Advanced subjects include Machine Learning, Deep Learning, AI and Robotics, Advanced Data Science and NLP electives.",
     "answerable": true
   },
   {
     "id": 20,
     "difficulty": "hard",
-    "question": "What evidence in the document supports its stated programme objectives?",
-    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "question": "What combination of courses could prepare a student for an applied machine-learning project?",
+    "reference_answer": "A relevant sequence includes Foundation of Data Science, Data Science Lab, Machine Learning and Techniques, Machine Learning Lab, Deep Learning and Project Work.",
     "answerable": true
   },
   {
     "id": 21,
     "difficulty": "unanswerable",
-    "question": "What was the exact placement package received by the top student last year?",
-    "reference_answer": "The document does not provide this information.",
+    "question": "What was the exact placement package received by the highest-paid graduate in the most recent graduating batch?",
+    "reference_answer": "The syllabus does not provide this information.",
     "answerable": false
   },
   {
     "id": 22,
     "difficulty": "unanswerable",
-    "question": "What is the personal mobile number of the university Vice Chancellor?",
-    "reference_answer": "The document does not provide this information.",
+    "question": "What is the personal mobile number of the current Head of Department?",
+    "reference_answer": "The syllabus does not provide this information.",
     "answerable": false
   },
   {
     "id": 23,
     "difficulty": "unanswerable",
-    "question": "What is the current live weather on the university campus?",
-    "reference_answer": "The document does not provide this information.",
+    "question": "How many students enrolled in this programme in the current academic year?",
+    "reference_answer": "The syllabus does not provide this information.",
     "answerable": false
   },
   {
     "id": 24,
     "difficulty": "unanswerable",
-    "question": "Which student scored the highest marks in the latest examination?",
-    "reference_answer": "The document does not provide this information.",
+    "question": "Which company will hire the largest number of students next year?",
+    "reference_answer": "The syllabus does not provide this information.",
     "answerable": false
   },
   {
     "id": 25,
     "difficulty": "unanswerable",
-    "question": "What will the university's exact admission cutoff be next year?",
-    "reference_answer": "The document does not provide this information.",
+    "question": "What will be the exact cutoff rank for admission in the next admission cycle?",
+    "reference_answer": "The syllabus does not provide this information.",
     "answerable": false
   }
 ]
