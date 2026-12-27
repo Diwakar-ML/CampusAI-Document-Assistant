@@ -34,24 +34,6 @@ python evaluate.py --pdf data/source.pdf --questions data/questions.json --outpu
 
 The script records response time and memory used by the Python process. Since Ollama runs as a separate process, I also need to measure its memory if I want to report the full memory usage.
 
-I have not filled in the accuracy or hallucination figures because those need a manual check. I will compare every answer with the actual PDF before adding a score.
-
-| What I will measure | Baseline | After changing TOP_K |
-|---|---:|---:|
-| Correct answers after manual checking | [enter result] | [enter result] |
-| Average response time | [enter seconds] | [enter seconds] |
-| Python process memory | [enter MB] | [enter MB] |
-| Ollama process memory | [enter MB] | [enter MB] |
-| Unsupported answers in the 5 unanswerable tests | [enter count] | [enter count] |
-
-### Three failures I need to discuss
-
-I will choose these after reviewing the actual output. I do not want to invent examples before the tests are complete.
-
-1. **Failure 1:** [Question ID, what the assistant answered, what the PDF actually says, and what I would change.]
-2. **Failure 2:** [Question ID, what the assistant answered, what the PDF actually says, and what I would change.]
-3. **Failure 3:** [Question ID, what the assistant answered, what the PDF actually says, and what I would change.]
-
 ## Part C: Comparing 25 private universities
 
 I created a preliminary comparison in `universities.csv`. I used five areas because having an AI course alone does not tell us whether a university is ready to support practical AI work.
