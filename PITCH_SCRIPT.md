@@ -1,22 +1,51 @@
-# CampusAI — Three-minute product pitch
+# CampusAI – 3-minute demo pitch
 
-## 0:00–0:25 | Opening
-Good morning. I built CampusAI, a small on-device document assistant for universities. Universities work with large amounts of academic information: curriculum documents, course regulations, policies and student handbooks. Finding one specific answer can take time, and a normal chatbot may not show the exact source behind its answer.
+## 0:00–0:25 | Start
 
-## 0:25–0:55 | What I built
-CampusAI lets a user upload a public PDF and ask questions in normal language. It searches the document, sends only the selected passages to a small language model running locally, and displays the page references and source text used for the answer.
+Good morning. I am presenting CampusAI, a small project I built to make academic PDFs easier to search.
 
-## 0:55–1:35 | Live demonstration
-[Show the uploaded syllabus and its page count. Ask: “Which subjects are listed in Semester V?” Show the answer and open the evidence passages. Then ask an unanswerable question, such as: “What was the highest placement package last year?” Show whether the assistant correctly says that the document does not provide that information.]
+Students often need to find one detail in a long syllabus, handbook or set of academic rules. Going through the whole document takes time. A normal chatbot can give an answer quickly, but it may not show where that answer came from. I wanted to work on that problem.
 
-## 1:35–2:10 | Why it matters to REDUCATE.AI and PLANTO.AI
-REDUCATE.AI describes a broader education ecosystem with AI learning tools, virtual labs, assessments, learner progress and AI assistants. PLANTO.AI describes AI-enabled Centres of Excellence with infrastructure, tools, mentorship and hands-on learning. CampusAI is not a replacement for those products. It is a focused, testable example of a document knowledge assistant that could be demonstrated in a campus AI lab or used as a complementary module for approved academic documents.
+## 0:25–0:55 | What the project does
 
-## 2:10–2:40 | Why on-device AI
-The model runs on the institution's computer through Ollama, rather than sending document text to a paid hosted model API. This can reduce external data sharing and recurring API charges. It does not automatically make a deployment secure: the institution still needs device controls, access permissions, approved documents and human review.
+With CampusAI, a user uploads a PDF and asks a question in everyday language. The app searches the document, sends the useful passages to a small language model running on the laptop, and displays the answer with the page number and source text.
 
-## 2:40–2:55 | Evaluation
-I prepared 25 questions: 10 easy, 10 hard and 5 unanswerable. I measured response time and Python-process memory, and I manually reviewed answers for correctness and unsupported claims. [Insert the actual baseline and second-run measurements after completing both runs.]
+The main point is that the user can check the answer against the original document.
 
-## 2:55–3:00 | Closing
-CampusAI is a practical starting point for private, evidence-based document assistance. Thank you.
+## 0:55–1:35 | Show the demo
+
+[Upload the selected syllabus and show its page count.]
+
+I will ask: “Which subjects are listed in Semester V?”
+
+[Show the answer, then point out the page number and passage used.]
+
+Now I will ask something the syllabus does not tell us, such as: “What was the highest placement package last year?”
+
+[Show the actual response. Explain honestly whether it correctly says the information is not available.]
+
+This second question is important. I do not want the assistant to guess when the document does not contain the answer.
+
+## 1:35–2:10 | Why I looked at REDUCATE.AI and PLANTO.AI
+
+I checked the public websites of REDUCATE.AI and PLANTO.AI to understand their work.
+
+REDUCATE.AI describes learning and assessment tools, virtual labs and AI-based support for education. PLANTO.AI focuses on AI-enabled Centres of Excellence, where people can learn by working with AI tools and infrastructure.
+
+I see CampusAI as a small project that could complement those areas. For example, it could be demonstrated in an AI lab or tested with approved university documents. I am not presenting it as a replacement for either company's existing platform.
+
+## 2:10–2:40 | Why run it on the laptop?
+
+I chose a local model because the document text does not need to be sent to a paid, hosted model API for the basic demo. This can reduce external sharing of data and avoid per-request API charges.
+
+There is an important limitation: running a model locally does not automatically make the whole system secure. A real university deployment would still need user permissions, device security, approved documents and proper testing.
+
+## 2:40–2:55 | How I tested it
+
+I prepared 25 questions: 10 easy, 10 difficult and 5 that should not be answerable from the syllabus. I am comparing two retrieval settings and checking the answers against the document.
+
+[Insert the real accuracy, response time and memory results after completing the tests. Do not read out estimates.]
+
+## 2:55–3:00 | Finish
+
+This is my first version of CampusAI. The next step is to improve retrieval, test it with more users and make document access safer. Thank you.
