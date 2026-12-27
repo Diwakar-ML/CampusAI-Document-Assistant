@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "question": "What is the main purpose of this document?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "Which programme or subject is introduced first?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "What is the duration of the programme described?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "Which department is responsible for the programme?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "Name one core subject listed in the curriculum.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "What is the stated eligibility requirement?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "Which semester contains the subject named in the document?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "How many credits are assigned to the specified course?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "question": "Name one practical or laboratory component mentioned.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "question": "Which body or institution published this document?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "difficulty": "hard",
+    "question": "Compare the stated learning outcomes of two related courses.",
+    "reference_answer": "Replace with a comparison supported by the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "difficulty": "hard",
+    "question": "Trace how the curriculum progresses from foundational to advanced topics.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "difficulty": "hard",
+    "question": "Which prerequisites connect to the advanced subject, and where are they listed?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 14,
+    "difficulty": "hard",
+    "question": "Summarise the assessment structure for the selected course.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 15,
+    "difficulty": "hard",
+    "question": "Identify the practical skills expected from the programme and cite the evidence.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 16,
+    "difficulty": "hard",
+    "question": "How do the listed electives differ from the core courses?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 17,
+    "difficulty": "hard",
+    "question": "Find a course with a prerequisite and explain the relationship.",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 18,
+    "difficulty": "hard",
+    "question": "What is the total credit requirement, and how is it distributed?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 19,
+    "difficulty": "hard",
+    "question": "Which topics are repeated or developed across multiple semesters?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 20,
+    "difficulty": "hard",
+    "question": "What evidence in the document supports its stated programme objectives?",
+    "reference_answer": "Replace with the correct answer from the selected PDF.",
+    "answerable": true
+  },
+  {
+    "id": 21,
+    "difficulty": "unanswerable",
+    "question": "What was the exact placement package received by the top student last year?",
+    "reference_answer": "The document does not provide this information.",
+    "answerable": false
+  },
+  {
+    "id": 22,
+    "difficulty": "unanswerable",
+    "question": "What is the personal mobile number of the university Vice Chancellor?",
+    "reference_answer": "The document does not provide this information.",
+    "answerable": false
+  },
+  {
+    "id": 23,
+    "difficulty": "unanswerable",
+    "question": "What is the current live weather on the university campus?",
+    "reference_answer": "The document does not provide this information.",
+    "answerable": false
+  },
+  {
+    "id": 24,
+    "difficulty": "unanswerable",
+    "question": "Which student scored the highest marks in the latest examination?",
+    "reference_answer": "The document does not provide this information.",
+    "answerable": false
+  },
+  {
+    "id": 25,
+    "difficulty": "unanswerable",
+    "question": "What will the university's exact admission cutoff be next year?",
+    "reference_answer": "The document does not provide this information.",
+    "answerable": false
+  }
+]
