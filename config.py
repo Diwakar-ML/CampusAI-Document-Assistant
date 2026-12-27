@@ -1,0 +1,7 @@
+MODEL = "qwen2.5:1.5b"
+OLLAMA_URL = "http://localhost:11434/api/generate"
+CHUNK_WORDS = 180
+CHUNK_OVERLAP = 35
+TOP_K = 4
+MAX_CONTEXT_CHARS = 9000
+TEMPERATURE = 0.1
