@@ -1,4 +1,10 @@
-import fitz
+import sys
+from pathlib import Path
+
+# Ensure the repository root is importable when pytest collects this file.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import pymupdf as fitz
 import pytest
 
 from retrieval import extract_pages_from_bytes, make_chunks, LocalRetriever
