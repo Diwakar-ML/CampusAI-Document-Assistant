@@ -34,6 +34,25 @@ Research notes prepared 27 December 2026. University pages and programme offerin
 - Parul University: https://paruluniversity.ac.in/
 - Jain (Deemed-to-be University): https://www.jainuniversity.ac.in/
 
+- Graphic Era — AI & High-Performance Computing Centre with NVIDIA DGX B200: https://geu.ac.in/other-links/centre-for-ai-high-performance-computing
+- Amity — Centre for Artificial Intelligence and NVIDIA DGX A100 infrastructure: https://www.amity.edu/noida/acai/
+- Chitkara — AI Laboratory and Microsoft Azure support: https://curin.chitkara.edu.in/labs/ai-laboratory/
+- Alliance University — B.Tech AI and Data Science: https://www.alliance.edu.in/program/b-tech-in-artificial-intelligence-and-data-science/
+- Lovely Professional University — B.Tech CSE AI and Data Science: https://www.lpu.in/programmes/engineering/b-tech-cse-artificial-intelligence-and-data-science
+- Shiv Nadar University — Data Science research: https://snu.edu.in/schools/school-of-natural-sciences/research-areas/data-science/
+- SRM University Sikkim — B.Tech CSE AI and Data Science: https://srmus.ac.in/btech-ComputerScience-Engineering-AI-DS
+- Amity Centre for AI academic pathways: https://amity.edu/noida/acai/academics.aspx
+- SRM University-AP AI Technology Institute: https://www.srmap.edu.in/aiti/
+- Symbiosis Artificial Intelligence Institute: https://saii.edu.in/about-us.php
+- Karunya B.Tech AI and Data Science: https://www.karunya.edu/ds/programmes
+- Karunya Division of Digital Sciences and named AI research centres: https://www.karunya.edu/division-of-digital-sciences/
+- VIT Centre for Artificial Intelligence Research: https://vit.ac.in/centers/cfair
+- VIT Generative AI Lab: https://vit.ac.in/scope/facilities/gen-ai-lab
+- VIT AI Lab: https://vit.ac.in/scope/facilities/artificial-intelligence-lab
+- Manipal School of Computer Engineering: https://www.manipal.edu/academics/departments/school-of-computer-engineering-mit-manipal
+- Thapar TIET-UQ Centre of Excellence: https://dsai.thapar.edu/about
+- UPES AI Centre announcement: https://www.upes.ac.in/news-and-press-release/upes-announces-new-centre-of-excellence-for-ai-plans-to-invest-inr-50-crores-to-support-cutting-edge-research
+
 ## Suggested public document for Part A
 
 Osmania University B.E. CSE (Artificial Intelligence and Data Science) syllabus, hosted by Methodist College:
