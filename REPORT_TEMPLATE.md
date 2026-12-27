@@ -50,6 +50,16 @@ See universities.csv and PART_C_SOURCE_NOTES.md. The current spreadsheet is a pr
 
 Before submitting, verify each university's current programme and facilities from its official pages, record the access date, and document the evidence supporting every score. Do not present a provisional score as an audited national ranking.
 
+### Why the top five scored highest in this evidence-based first pass
+
+1. **Mahindra University (85/100):** It publishes a dedicated Centre for AI and Supercomputing, NVIDIA high-performance compute, and a collaboration with UC San Diego. This gives it evidence across AI education, compute and collaboration.
+2. **Karunya Institute of Technology and Sciences (85/100):** It lists a B.Tech in AI and Data Science and dedicated Microsoft and NVIDIA centres for AI/data science.
+3. **Graphic Era (85/100):** It publishes an AI and High-Performance Computing Centre built with NVIDIA, including DGX B200 infrastructure, and AI/Data Science specialisations.
+4. **SRM University-AP (80/100):** It has a dedicated AI Technology Institute with AI degree pathways and research, and a university brochure describes collaboration with Carnegie Mellon University.
+5. **Chitkara University (75/100):** It publishes an AI Centre of Excellence laboratory and describes Microsoft Azure support for AI-related work. Chandigarh University also scores 75; its Intel India/IndiaAI Data Lab announcement is another strong public signal.
+
+**Scoring limitation:** The scores are provisional evidence scores, not a definitive ranking of university quality. Digital-campus technology received zero wherever a specific, verifiable public source was not collected in this pass. A zero therefore means “not evidenced in this research pass”, not “the university has no such capability”. The list must be checked and refined before submission.
+
 ## Part D: Pitch
 
 The three-minute pitch is in PITCH_SCRIPT.md. It is tailored to the public positioning of REDUCATE.AI and PLANTO.AI:
